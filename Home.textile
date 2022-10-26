@@ -26,7 +26,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 
 
-**T47LicenseManager** is a license manager service for Java (and expecially Java over Spring Boot) projects.
+*T47LicenseManager* is a license manager service for Java (and expecially Java over Spring Boot) projects.
 
 **T47LicenseManager** is designed to manage
 
